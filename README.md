@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Javier Rivera Vargas 👋
+**Analista de Datos | Python • SQL • Power BI**
 
-<!--
-**RiveraMK/RiveraMK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Transformo datos crudos en decisiones claras mediante limpieza y análisis de datos en Python, consultas SQL y dashboards interactivos en Power BI.
 
-Here are some ideas to get you started:
+### 🚀 Proyectos Destacados
+* **[Dashboard de Análisis de Autos (`proyecto-car-dashboard`)](https://github.com/RiveraMK/proyecto-car-dashboard):** Exploración y visualización interactiva de datos automotrices *(lo actualizaremos y ordenaremos en los siguientes pasos)*.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*(Iré agregando aquí mis proyectos completos y documentados conforme los preparemos).*
+
+### 📫 Contacto
+* **LinkedIn:** [linkedin.com/in/javier-rivera-vargas](https://www.linkedin.com/in/javier-rivera-vargas)
+* **GitHub:** [github.com/RiveraMK](https://github.com/RiveraMK)
